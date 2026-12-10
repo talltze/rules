@@ -1,19 +1,29 @@
-# > HSBC HK
+# NAME: Banks
+# UPDATED: 2026-12
+
+# === HSBC HK  ===
 DOMAIN-SUFFIX,hsbc.com.hk
 DOMAIN-SUFFIX,hsbc.hk
+DOMAIN-SUFFIX,hsbc
+DOMAIN-SUFFIX,hsbc.com
+DOMAIN-SUFFIX,hsbc.net
 DOMAIN-SUFFIX,hsbc.edge.sdk.awswaf.com
 DOMAIN-SUFFIX,c-hsbc.lytics.io
+# 如 App 内「线上对话」客服打不开，取消下面两行注释（第三方客服 SDK）
+# DOMAIN-SUFFIX,liveperson.net
+# DOMAIN-SUFFIX,lpsnmedia.net
 
-# > CNCBI
-DOMAIN-SUFFIX,citicbank.com.hk
+# === CNCBI  ===
 DOMAIN-SUFFIX,cncbinternational.com
+DOMAIN-SUFFIX,citicbank.com.hk
 
-# > ZA Bank
+# === ZA Bank  ===
 DOMAIN-SUFFIX,za.group
-DOMAIN-SUFFIX,za.group.hk
 DOMAIN-SUFFIX,zainvest.group
 DOMAIN-SUFFIX,zajourney.com
+DOMAIN-SUFFIX,zaticdn.com
+DOMAIN-SUFFIX,zabank.com
 
-# > Wise
+# === Wise ===
 DOMAIN-SUFFIX,wise.com
 DOMAIN-SUFFIX,transferwise.com
