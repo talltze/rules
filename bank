@@ -10,8 +10,8 @@ DOMAIN-SUFFIX,hsbc.net
 DOMAIN-SUFFIX,hsbc.edge.sdk.awswaf.com
 DOMAIN-SUFFIX,c-hsbc.lytics.io
 # 如 App 内「线上对话」客服打不开，取消下面两行注释（第三方客服 SDK）
-# DOMAIN-SUFFIX,liveperson.net
-# DOMAIN-SUFFIX,lpsnmedia.net
+DOMAIN-SUFFIX,liveperson.net
+DOMAIN-SUFFIX,lpsnmedia.net
 
 # === CNCBI  ===
 DOMAIN-SUFFIX,cncbinternational.com
