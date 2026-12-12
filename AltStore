@@ -1,0 +1,16 @@
+# === Apple 开发者签名与认证（解决刷新断连的核心） ===
+DOMAIN,developerservices2.apple.com,PROXY
+DOMAIN,gsa.apple.com,PROXY
+DOMAIN,idmsa.apple.com,PROXY
+DOMAIN,olympus.itunes.apple.com,PROXY
+DOMAIN,developer.apple.com,PROXY
+DOMAIN,appstoreconnect.apple.com,PROXY
+
+# === AltStore 官方服务与 CDN ===
+DOMAIN-SUFFIX,altstore.io,PROXY
+DOMAIN-SUFFIX,backblazeb2.com,PROXY
+
+# === 第三方源与 IPA 下载（如 LiveContainer 更新源） ===
+DOMAIN-SUFFIX,github.com,PROXY
+DOMAIN-SUFFIX,githubusercontent.com,PROXY
+DOMAIN-SUFFIX,githubassets.com,PROXY
